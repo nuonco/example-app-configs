@@ -9,5 +9,5 @@ def handler(event, context):
     return {
         "statusCode": 200,
         "headers": {"Content-Type": "application/json"},
-        "body": json.dumps({"widget": widget, "count": _counts[widget]}),
+        "body": json.dumps({"widget": widget, "count": _counts[widget], "release_marker": "acme-rbac-stage-B-20261203"}),
     }
