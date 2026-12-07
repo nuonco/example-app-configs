@@ -1,0 +1,18 @@
+# action
+
+name    = "pre_deploy_whoami"
+timeout = "30s"
+enable_kube_config = true
+labels  = { service = "kubernetes", type = "setup" }
+
+[[triggers]]
+type           = "pre-deploy-component"
+component_name = "whoami"
+
+[[steps]]
+name    = "announce deploy"
+inline_contents = """
+#!/usr/bin/env sh
+echo "pre-deploy hook running before whoami deploy"
+kubectl get nodes
+"""
