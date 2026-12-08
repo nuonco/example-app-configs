@@ -11,4 +11,8 @@ module "lambda_function" {
 
   cloudwatch_logs_retention_in_days = 3
   logging_log_group                 = "/aws/lambda/${var.install_id}/${var.function_name}"
+
+  environment_variables = {
+    ENVIRONMENT = var.environment
+  }
 }

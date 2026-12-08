@@ -17,3 +17,15 @@ description  = "The sub domain for the AWS API Gateway"
 default      = "api"
 display_name = "Sub Domain"
 group        = "dns"
+
+[[group]]
+name         = "app"
+description  = "Application settings"
+display_name = "Application settings"
+
+[[input]]
+name         = "environment"
+description  = "Deployment environment label for the Lambda function, e.g., dev, stage, or prod"
+display_name = "Environment"
+group        = "app"
+required     = true

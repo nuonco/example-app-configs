@@ -9,3 +9,4 @@ approval_option = "approve-all"
 [[inputs]]
 domain = "stage.nuon.run"
 sub_domain = "api"
+environment = "stage"

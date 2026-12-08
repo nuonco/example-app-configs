@@ -9,3 +9,7 @@ variable "region" {
 variable "install_id" {
   type = string
 }
+
+variable "environment" {
+  type = string
+}
