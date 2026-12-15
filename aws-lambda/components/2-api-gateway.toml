@@ -12,7 +12,7 @@ branch    = "main"
 [vars]
 install_id                  = "{{.nuon.install.id}}"
 region                      = "{{.nuon.install_stack.outputs.region}}"
-name                        = "{{.nuon.inputs.inputs.sub_domain}}"
+name                        = "{{.nuon.inputs.inputs.sub_domain}}-new"
 domain_name                 = "{{.nuon.install.sandbox.outputs.nuon_dns.public_domain.name }}"
 domain_name_certificate_arn = "{{.nuon.components.certificate.outputs.public_domain_certificate_arn}} "
 lambda_function_arn         = "{{.nuon.components.lambda_function.outputs.lambda_function.lambda_function_arn}}"
