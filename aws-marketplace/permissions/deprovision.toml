@@ -1,0 +1,8 @@
+type         = "deprovision"
+name         = "{{.nuon.install.id}}-deprovision"
+description  = "deprovision sandbox and components. you must still delete the cf stack to delete the runner, ec2 vm, and vpc."
+display_name = "deprovision role"
+
+[[policies]]
+name     = "deprovision-scoped"
+contents = "./workload_policy.json"
