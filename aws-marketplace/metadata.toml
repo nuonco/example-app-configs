@@ -1,0 +1,5 @@
+version = "v2"
+
+description  = "AWS Lambda behind API Gateway, sold through AWS Marketplace Quick Launch."
+display_name = "AWS Marketplace app"
+readme       = "./README.md"

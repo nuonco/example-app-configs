@@ -1,0 +1,8 @@
+type         = "maintenance"
+name         = "{{.nuon.install.id}}-maintenance"
+description  = "operate and remediate the app's components."
+display_name = "maintenance role"
+
+[[policies]]
+name     = "maintenance-scoped"
+contents = "./workload_policy.json"
