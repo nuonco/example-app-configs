@@ -1,4 +1,4 @@
-saas_product_id            = "prod-0123456789abcdef0"
-seller_cloud_connection_id = "clc0123456789abcdef0123456"
-package_bucket_name        = "nuon-marketplace-123456789012-clc0123456789abcdef0123456"
+saas_product_id            = "prod-hhbbukbmax5as"
+seller_cloud_connection_id = "clcrc73c0eyw2c1dk6vmc1m2iu"
+package_bucket_name        = "nuon-marketplace-949309607565-clcrc73c0eyw2c1dk6vmc1m2iu"
 package_bucket_region      = "us-east-1"
