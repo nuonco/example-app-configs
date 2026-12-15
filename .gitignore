@@ -67,6 +67,7 @@ crash.*.log
 !aca-simple/sandbox.tfvars
 !azure-custom-storage/sandbox.tfvars
 !aws-lambda/sandbox.tfvars
+!aws-marketplace/sandbox.tfvars
 !byo-vpc/sandbox.tfvars
 !eks-arm/sandbox.tfvars
 !eks-multi-env/sandbox.tfvars
