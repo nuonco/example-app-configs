@@ -1,0 +1,38 @@
+name = "main"
+
+send_statuses_on_ignore = true
+
+[public_repo]
+repo      = "nuonco/example-app-configs"
+directory = "aws-lambda"
+branch    = "main"
+
+[run]
+mode       = "on_tag"
+tag_prefix = "aws-lambda/"
+paths      = ["aws-lambda/**"]
+
+[preview]
+mode          = "plan-only"
+set_statuses  = true
+comment       = true
+ignore_drafts = true
+react         = true
+
+[preview.label_selector]
+preview = "true"
+
+[[install_groups]]
+name  = "stage"
+order = 1
+
+[install_groups.label_selector]
+env = "stage"
+
+[[install_groups]]
+name    = "prod"
+order   = 2
+default = true
+
+[install_groups.label_selector]
+env = "prod"
