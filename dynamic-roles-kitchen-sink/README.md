@@ -30,8 +30,10 @@ This app uses **entity roles** (inline) as the primary assignment so each config
 | `provision` | `{{.nuon.install.id}}-sandbox-provision` |
 | `reprovision` | `{{.nuon.install.id}}-sandbox-maintenance` |
 | `deprovision` | `{{.nuon.install.id}}-sandbox-deprovision` |
+| `sync_secrets` | `{{.nuon.install.id}}-sandbox-secrets` |
 
-Roles are defined in `permissions/sandbox-provision.toml`, `sandbox-maintenance.toml`, `sandbox-deprovision.toml`.
+Roles are defined in `permissions/sandbox-provision.toml`, `sandbox-maintenance.toml`, `sandbox-deprovision.toml`,
+and `sandbox-secrets.toml`.
 
 ### Components
 

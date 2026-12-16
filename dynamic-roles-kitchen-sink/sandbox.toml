@@ -28,3 +28,7 @@ role      = "{{.nuon.install.id}}-sandbox-maintenance"
 [[operation_roles]]
 operation = "deprovision"
 role      = "{{.nuon.install.id}}-sandbox-deprovision"
+
+[[operation_roles]]
+operation = "sync_secrets"
+role      = "{{.nuon.install.id}}-sandbox-secrets"
