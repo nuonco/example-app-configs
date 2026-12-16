@@ -15,8 +15,9 @@ launch the install stack from Quick Launch in their own account.
 
 - The provision, maintenance and deprovision roles use one scoped policy, `permissions/workload_policy.json`.
   AWS Marketplace rejects templates with `AdministratorAccess` or broad IAM grants.
-- Every role a component creates inherits the caller's permissions boundary. The Lambda module reads the boundary
-  from the role running Terraform and applies it to the function's role.
+- Every role a component creates inherits the install's permissions boundary. The install stack outputs the boundary
+  as `workload_boundary_arn`, the component takes it as a variable, and the Lambda module applies it to the
+  function's role.
 - There is no break glass role and no managed policy.
 
 ## Setup
