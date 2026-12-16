@@ -1,11 +1,5 @@
-data "aws_caller_identity" "current" {}
-
-data "aws_iam_role" "caller" {
-  name = split("/", data.aws_caller_identity.current.arn)[1]
-}
-
 locals {
-  role_permissions_boundary = data.aws_iam_role.caller.permissions_boundary == "" ? null : data.aws_iam_role.caller.permissions_boundary
+  role_permissions_boundary = var.workload_boundary_arn == "" ? null : var.workload_boundary_arn
 }
 
 module "lambda_function" {

@@ -10,6 +10,7 @@ directory = "aws-marketplace/src/components/lambda-function"
 branch    = "main"
 
 [vars]
-install_id    = "{{.nuon.install.id}}"
-region        = "{{.nuon.install_stack.outputs.region}}"
-function_name = "hello-{{.nuon.install.id}}"
+install_id            = "{{.nuon.install.id}}"
+region                = "{{.nuon.install_stack.outputs.region}}"
+function_name         = "hello-{{.nuon.install.id}}"
+workload_boundary_arn = "{{.nuon.install_stack.outputs.workload_boundary_arn}}"
