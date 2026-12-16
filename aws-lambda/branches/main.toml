@@ -23,15 +23,22 @@ react         = true
 preview = "true"
 
 [[install_groups]]
-name  = "stage"
+name  = "preview"
 order = 1
+
+[install_groups.label_selector]
+preview = "true"
+
+[[install_groups]]
+name  = "stage"
+order = 2
 
 [install_groups.label_selector]
 env = "stage"
 
 [[install_groups]]
 name    = "prod"
-order   = 2
+order   = 3
 default = true
 
 [install_groups.label_selector]
