@@ -22,8 +22,17 @@ launch the install stack from Quick Launch in their own account.
 
 ## Setup
 
-Fill in `aws_marketplace.toml` with your SaaS product, seller cloud connection and package bucket. Then follow the
-[AWS Marketplace guide](https://docs.nuon.co/guides/aws-marketplace) to sync the config and publish the listing.
+Fill in `aws_marketplace.toml` with your SaaS product, container product, seller cloud connection and package bucket.
+Then follow the [AWS Marketplace guide](https://docs.nuon.co/guides/aws-marketplace) to sync the config and publish
+the listing.
+
+The install stack uses the published `runner/asg-marketplace` template, which boots the runner from an image in your
+container product instead of downloading a script. Create a `runner` repository under `repository_prefix` and copy
+the runner into it before you stage the template:
+
+```bash
+nuon marketplace release --version 1.0.0 --runner --aws-profile seller
+```
 
 ## Components
 

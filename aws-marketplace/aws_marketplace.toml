@@ -1,4 +1,6 @@
 saas_product_id            = "prod-0123456789abcdef0"
+container_product_id       = "prod-abcdef0123456789a"
+repository_prefix          = "acme/aws-marketplace"
 seller_cloud_connection_id = "clc0123456789abcdef0123456"
 package_bucket_name        = "nuon-marketplace-123456789012-clc0123456789abcdef0123456"
 package_bucket_region      = "us-east-1"
